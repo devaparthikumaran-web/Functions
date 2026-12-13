@@ -9,6 +9,5 @@ int main()
     cin>>radius;
     area=3.14159 * pow(radius,2.0);
     cout<<"The area is " << area <<endl;
-    system (“pause”);
     return 0;
 }
